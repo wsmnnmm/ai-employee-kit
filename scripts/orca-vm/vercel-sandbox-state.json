@@ -1,0 +1,15 @@
+{
+  "snapshotId": "",
+  "authSourceSnapshotId": "",
+  "authSandboxId": "",
+  "scope": "",
+  "project": "",
+  "port": 6768,
+  "timeout": "30m",
+  "snapshotExpiration": "30d",
+  "vcpus": 2,
+  "runtime": "node24",
+  "repoUrl": "https://github.com/wsmnnmm/ai-employee-kit.git",
+  "repoRef": "main",
+  "projectRoot": "/home/vercel-sandbox/ai-employee-kit"
+}

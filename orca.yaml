@@ -1,0 +1,17 @@
+scripts:
+  setup: ./scripts/setup.sh
+
+environmentRecipes:
+  - id: vercel-sandbox
+    name: Vercel Sandbox
+    description: Fresh Vercel Sandbox per workspace. The image runs an Orca server; Codex is installed there and signed in on the auth snapshot.
+    create: ./scripts/orca-vm/vercel-sandbox-create.sh
+    destroy: ./scripts/orca-vm/vercel-sandbox-destroy.sh
+    timeoutSeconds:
+      create: 1800
+      destroy: 120
+    passEnv:
+      - GH_TOKEN
+      - GITHUB_TOKEN
+      - ORCA_VERCEL_SCOPE
+      - ORCA_VERCEL_PROJECT
